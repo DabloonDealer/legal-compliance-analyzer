@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Legal Compliance Analyzer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #333;
+        }
+
+        .upload-section {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .upload-section input[type=file] {
+            margin: 10px 0;
+        }
+
+        .upload-section button {
+            padding: 10px 20px;
+            border: none;
+            background: #4CAF50;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .results-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .chart-container {
+            text-align: center;
+        }
+
+        .analysis-container {
+            padding: 0 20px;
+        }
+
+        .analysis-container ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .error-message {
+            color: red;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .score-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .score-box {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .score-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Legal Compliance Analyzer</h1>
+        </header>
+
+        <section class="upload-section">
+            <form action="/analyze" method="post" enctype="multipart/form-data">
+                <input type="file" name="file" accept=".docx" required>
+                <br>
+                <button type="submit">Analyze</button>
+            </form>
+            {% if error %}
+                <div class="error-message">{{ error }}</div>
+            {% endif %}
+        </section>
+
+        {% if results %}
+        <section class="results-section">
+            <div class="chart-container">
+                <h3>GDPR Compliance</h3>
+                <canvas id="gdprChart"></canvas>
+                <div class="score-box">
+                    <div class="score-value">{{ "%.1f"|format(results.gdpr_score) }}%</div>
+                    <div>GDPR Score</div>
+                </div>
+            </div>
+            <div class="chart-container">
+                <h3>Overall Compliance</h3>
+                <canvas id="overallChart"></canvas>
+                <div class="score-box">
+                    <div class="score-value">{{ "%.1f"|format(results.overall_compliance_score) }}%</div>
+                    <div>Overall Score</div>
+                </div>
+            </div>
+            <div class="chart-container">
+                <h3>DPDP Compliance</h3>
+                <canvas id="dpdpChart"></canvas>
+                <div class="score-box">
+                    <div class="score-value">{{ "%.1f"|format(results.dpdp_score) }}%</div>
+                    <div>DPDP Score</div>
+                </div>
+            </div>
+            <div class="analysis-container">
+                <h3>GDPR Compliant Areas:</h3>
+                <ul>
+                    {% for label in results.gdpr_compliant_labels %}
+                    <li>{{ label }}</li>
+                    {% endfor %}
+                </ul>
+                <h3>GDPR Suggestions:</h3>
+                <ul>
+                    {% for suggestion in results.gdpr_suggestions %}
+                    <li>{{ suggestion }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="analysis-container">
+                <h3>DPDP Compliant Areas:</h3>
+                <ul>
+                    {% for label in results.dpdp_compliant_labels %}
+                    <li>{{ label }}</li>
+                    {% endfor %}
+                </ul>
+                <h3>DPDP Suggestions:</h3>
+                <ul>
+                    {% for suggestion in results.dpdp_suggestions %}
+                    <li>{{ suggestion }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </section>
+        {% endif %}
+    </div>
+
+    {% if results %}
+    <script>
+        function createDonutChart(elementId, score, label) {
+            const ctx = document.getElementById(elementId).getContext('2d');
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Compliant', 'Non-Compliant'],
+                    datasets: [{
+                        data: [score, 100 - score],
+                        backgroundColor: ['#4CAF50', '#FF4B5C']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { position: 'bottom' },
+                        title: {
+                            display: true,
+                            text: label
+                        }
+                    }
+                }
+            });
+        }
+
+        // Create three donut charts
+        createDonutChart('gdprChart', {{ results.gdpr_score }}, 'GDPR Compliance');
+        createDonutChart('overallChart', {{ results.overall_compliance_score }}, 'Overall Compliance');
+        createDonutChart('dpdpChart', {{ results.dpdp_score }}, 'DPDP Compliance');
+    </script>
+    {% endif %}
+</body>
+</html>

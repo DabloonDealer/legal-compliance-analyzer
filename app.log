@@ -1,0 +1,114 @@
+2025-04-20 14:22:30,429 - __main__ - INFO - Starting Flask application
+2025-04-20 14:22:30,451 - werkzeug - WARNING -  * Debugger is active!
+2025-04-20 14:22:30,459 - werkzeug - INFO -  * Debugger PIN: 665-495-413
+2025-04-20 14:27:36,354 - werkzeug - INFO -  * Detected change in 'c:\\Amiltha\\sathyabama t.b.s\\6th semester\\Legal Compliance Analyzer\\app.py', reloading
+2025-04-20 14:27:52,492 - __main__ - INFO - Starting Flask application
+2025-04-20 14:27:52,513 - werkzeug - WARNING -  * Debugger is active!
+2025-04-20 14:27:52,522 - werkzeug - INFO -  * Debugger PIN: 665-495-413
+2025-04-23 10:39:56,164 - __main__ - INFO - Starting Flask application
+2025-04-23 10:39:56,261 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-04-23 10:39:56,261 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-23 10:39:56,261 - werkzeug - INFO -  * Restarting with stat
+2025-04-23 10:40:17,285 - __main__ - INFO - Starting Flask application
+2025-04-23 10:40:17,315 - werkzeug - WARNING -  * Debugger is active!
+2025-04-23 10:40:17,333 - werkzeug - INFO -  * Debugger PIN: 665-495-413
+2025-04-23 10:40:22,122 - __main__ - DEBUG - Rendering index page
+2025-04-23 10:40:22,385 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:40:22] "GET / HTTP/1.1" 200 -
+2025-04-23 10:40:23,227 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:40:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-04-23 10:40:46,713 - __main__ - DEBUG - Starting analysis
+2025-04-23 10:40:46,718 - __main__ - DEBUG - Processing file: Bad_Sample.docx
+2025-04-23 10:40:46,756 - __main__ - DEBUG - Analyzing text
+2025-04-23 10:42:17,868 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 25.0, 'gdpr_compliant_labels': ['Consent Management', 'Data Subject Rights'], 'gdpr_suggestions': ['Improve GDPR compliance for Data Protection by Design', 'Improve GDPR compliance for Cross-border Data Transfer', 'Improve GDPR compliance for Purpose Limitation'], 'dpdp_score': 37.5, 'dpdp_compliant_labels': ['Significant Data Fiduciary', 'Consent and Notice', 'Data Principal Rights'], 'dpdp_suggestions': ['Improve DPDP compliance for Data Localization', 'Improve DPDP compliance for Data Processing Limitations', 'Improve DPDP compliance for Data Protection Board'], 'overall_compliance_score': 31.2}
+2025-04-23 10:42:17,891 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:42:17] "POST /analyze HTTP/1.1" 200 -
+2025-04-23 10:42:48,091 - __main__ - DEBUG - Rendering index page
+2025-04-23 10:42:48,099 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:42:48] "GET / HTTP/1.1" 200 -
+2025-04-23 10:43:15,415 - __main__ - DEBUG - Starting analysis
+2025-04-23 10:43:15,444 - __main__ - DEBUG - Processing file: Deceptive_Sample.docx
+2025-04-23 10:43:15,499 - __main__ - DEBUG - Analyzing text
+2025-04-23 10:43:20,785 - __main__ - DEBUG - Rendering index page
+2025-04-23 10:43:20,787 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:43:20] "GET / HTTP/1.1" 200 -
+2025-04-23 10:43:33,729 - __main__ - DEBUG - Starting analysis
+2025-04-23 10:43:33,736 - __main__ - DEBUG - Processing file: Good_Sample_Doc.docx
+2025-04-23 10:43:33,759 - __main__ - DEBUG - Analyzing text
+2025-04-23 10:45:41,448 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 62.5, 'gdpr_compliant_labels': ['Data Subject Rights', 'Consent Management', 'Purpose Limitation', 'Data Protection by Design', 'Storage Limitation'], 'gdpr_suggestions': ['Improve GDPR compliance for Data Minimization', 'Improve GDPR compliance for Cross-border Data Transfer', 'Improve GDPR compliance for Data Breach Notification'], 'dpdp_score': 75.0, 'dpdp_compliant_labels': ['Significant Data Fiduciary', 'Data Principal Rights', 'Data Security Safeguards', 'Consent and Notice', 'Data Protection Board', 'Data Processing Limitations'], 'dpdp_suggestions': ['Improve DPDP compliance for Grievance Redressal', 'Improve DPDP compliance for Data Localization'], 'overall_compliance_score': 68.8}
+2025-04-23 10:45:41,452 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:45:41] "POST /analyze HTTP/1.1" 200 -
+2025-04-23 10:46:46,634 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 100.0, 'gdpr_compliant_labels': ['Data Minimization', 'Data Breach Notification', 'Purpose Limitation', 'Cross-border Data Transfer', 'Data Subject Rights', 'Data Protection by Design', 'Consent Management', 'Storage Limitation'], 'gdpr_suggestions': [], 'dpdp_score': 87.5, 'dpdp_compliant_labels': ['Data Principal Rights', 'Data Localization', 'Grievance Redressal', 'Significant Data Fiduciary', 'Data Security Safeguards', 'Consent and Notice', 'Data Processing Limitations'], 'dpdp_suggestions': ['Improve DPDP compliance for Data Protection Board'], 'overall_compliance_score': 93.8}
+2025-04-23 10:46:46,638 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:46:46] "POST /analyze HTTP/1.1" 200 -
+2025-04-23 10:47:08,184 - __main__ - DEBUG - Rendering index page
+2025-04-23 10:47:08,203 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:47:08] "GET / HTTP/1.1" 200 -
+2025-04-23 10:47:20,590 - __main__ - DEBUG - Starting analysis
+2025-04-23 10:47:20,594 - __main__ - DEBUG - Processing file: Sample_Doc.docx
+2025-04-23 10:47:20,614 - __main__ - DEBUG - Analyzing text
+2025-04-23 10:48:01,184 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 75.0, 'gdpr_compliant_labels': ['Consent Management', 'Data Minimization', 'Data Subject Rights', 'Purpose Limitation', 'Data Protection by Design', 'Storage Limitation'], 'gdpr_suggestions': ['Improve GDPR compliance for Cross-border Data Transfer', 'Improve GDPR compliance for Data Breach Notification'], 'dpdp_score': 87.5, 'dpdp_compliant_labels': ['Consent and Notice', 'Significant Data Fiduciary', 'Data Security Safeguards', 'Data Principal Rights', 'Data Processing Limitations', 'Data Protection Board', 'Data Localization'], 'dpdp_suggestions': ['Improve DPDP compliance for Grievance Redressal'], 'overall_compliance_score': 81.2}
+2025-04-23 10:48:01,194 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2025 10:48:01] "POST /analyze HTTP/1.1" 200 -
+2025-04-23 10:53:06,010 - werkzeug - INFO -  * Detected change in 'C:\\Amiltha\\sathyabama t.b.s\\6th semester\\Legal Compliance Analyzer\\ml_model\\bart_model.py', reloading
+2025-04-23 10:53:12,065 - werkzeug - INFO -  * Restarting with stat
+2025-04-23 10:53:38,389 - __main__ - INFO - Starting Flask application
+2025-04-23 10:53:38,415 - werkzeug - WARNING -  * Debugger is active!
+2025-04-23 10:53:38,422 - werkzeug - INFO -  * Debugger PIN: 665-495-413
+2025-04-25 19:49:25,652 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-04-25 19:49:25,653 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-25 19:49:25,656 - werkzeug - INFO -  * Restarting with stat
+2025-04-25 19:49:35,311 - werkzeug - WARNING -  * Debugger is active!
+2025-04-25 19:49:35,318 - werkzeug - INFO -  * Debugger PIN: 100-592-000
+2025-04-25 19:51:14,835 - app - DEBUG - Rendering index page
+2025-04-25 19:51:15,022 - werkzeug - INFO - 127.0.0.1 - - [25/Apr/2025 19:51:15] "GET / HTTP/1.1" 200 -
+2025-04-25 19:51:15,401 - werkzeug - INFO - 127.0.0.1 - - [25/Apr/2025 19:51:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-04-25 19:51:27,775 - app - DEBUG - Starting analysis
+2025-04-25 19:51:27,778 - app - DEBUG - Processing file: Good_Sample_Doc.docx
+2025-04-25 19:51:27,803 - app - DEBUG - Analyzing text
+2025-04-25 19:51:38,884 - app - DEBUG - Rendering index page
+2025-04-25 19:51:38,911 - werkzeug - INFO - 127.0.0.1 - - [25/Apr/2025 19:51:38] "GET / HTTP/1.1" 200 -
+2025-04-25 19:52:11,778 - app - DEBUG - Starting analysis
+2025-04-25 19:52:11,786 - app - DEBUG - Processing file: Bad_Sample.docx
+2025-04-25 19:52:11,821 - app - DEBUG - Analyzing text
+2025-04-25 19:55:02,561 - app - DEBUG - Analysis complete: {'gdpr_score': 25.0, 'gdpr_compliant_labels': ['Consent Management', 'Data Subject Rights'], 'gdpr_suggestions': ['Improve GDPR compliance for Data Protection by Design', 'Improve GDPR compliance for Cross-border Data Transfer', 'Improve GDPR compliance for Purpose Limitation'], 'dpdp_score': 37.5, 'dpdp_compliant_labels': ['Significant Data Fiduciary', 'Consent and Notice', 'Data Principal Rights'], 'dpdp_suggestions': ['Improve DPDP compliance for Data Localization', 'Improve DPDP compliance for Data Processing Limitations', 'Improve DPDP compliance for Data Protection Board'], 'overall_compliance_score': 31.2}
+2025-04-25 19:55:02,589 - werkzeug - INFO - 127.0.0.1 - - [25/Apr/2025 19:55:02] "POST /analyze HTTP/1.1" 200 -
+2025-04-25 19:55:36,638 - app - DEBUG - Analysis complete: {'gdpr_score': 100.0, 'gdpr_compliant_labels': ['Data Minimization', 'Data Breach Notification', 'Purpose Limitation', 'Cross-border Data Transfer', 'Data Subject Rights', 'Data Protection by Design', 'Consent Management', 'Storage Limitation'], 'gdpr_suggestions': [], 'dpdp_score': 87.5, 'dpdp_compliant_labels': ['Data Principal Rights', 'Data Localization', 'Grievance Redressal', 'Significant Data Fiduciary', 'Data Security Safeguards', 'Consent and Notice', 'Data Processing Limitations'], 'dpdp_suggestions': ['Improve DPDP compliance for Data Protection Board'], 'overall_compliance_score': 93.8}
+2025-04-25 19:55:36,642 - werkzeug - INFO - 127.0.0.1 - - [25/Apr/2025 19:55:36] "POST /analyze HTTP/1.1" 200 -
+2025-04-26 12:38:38,287 - __main__ - INFO - Starting Flask application
+2025-04-26 12:38:38,438 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-04-26 12:38:38,444 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-26 12:38:38,452 - werkzeug - INFO -  * Restarting with stat
+2025-04-26 12:39:21,167 - __main__ - INFO - Starting Flask application
+2025-04-26 12:39:21,208 - werkzeug - WARNING -  * Debugger is active!
+2025-04-26 12:39:21,223 - werkzeug - INFO -  * Debugger PIN: 135-271-142
+2025-04-26 12:40:17,206 - __main__ - DEBUG - Rendering index page
+2025-04-26 12:40:17,391 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:40:17] "GET / HTTP/1.1" 200 -
+2025-04-26 12:40:17,796 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:40:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-04-26 12:40:30,316 - __main__ - DEBUG - Starting analysis
+2025-04-26 12:40:30,334 - __main__ - DEBUG - Processing file: 13pg_Example.docx
+2025-04-26 12:40:30,504 - __main__ - DEBUG - Analyzing text
+2025-04-26 12:40:34,382 - __main__ - DEBUG - Rendering index page
+2025-04-26 12:40:34,387 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:40:34] "GET / HTTP/1.1" 200 -
+2025-04-26 12:40:37,557 - __main__ - DEBUG - Rendering index page
+2025-04-26 12:40:37,584 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:40:37] "GET / HTTP/1.1" 200 -
+2025-04-26 12:40:56,286 - __main__ - DEBUG - Starting analysis
+2025-04-26 12:40:56,327 - __main__ - DEBUG - Processing file: Good_Sample_Doc.docx
+2025-04-26 12:40:56,404 - __main__ - DEBUG - Analyzing text
+2025-04-26 12:41:54,883 - __main__ - DEBUG - Starting analysis
+2025-04-26 12:41:55,019 - __main__ - DEBUG - Processing file: Deceptive_Sample.docx
+2025-04-26 12:41:55,249 - __main__ - DEBUG - Analyzing text
+2025-04-26 12:41:59,197 - __main__ - DEBUG - Rendering index page
+2025-04-26 12:41:59,381 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:41:59] "GET / HTTP/1.1" 200 -
+2025-04-26 12:42:16,114 - __main__ - DEBUG - Starting analysis
+2025-04-26 12:42:16,172 - __main__ - DEBUG - Processing file: Bad_Sample.docx
+2025-04-26 12:42:16,293 - __main__ - DEBUG - Analyzing text
+2025-04-26 12:42:28,399 - __main__ - DEBUG - Rendering index page
+2025-04-26 12:42:28,403 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:42:28] "GET / HTTP/1.1" 200 -
+2025-04-26 12:42:40,199 - __main__ - DEBUG - Starting analysis
+2025-04-26 12:42:40,216 - __main__ - DEBUG - Processing file: Sample_Doc.docx
+2025-04-26 12:42:40,268 - __main__ - DEBUG - Analyzing text
+2025-04-26 12:47:25,338 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 75.0, 'gdpr_compliant_labels': ['Consent Management', 'Data Minimization', 'Data Subject Rights', 'Purpose Limitation', 'Data Protection by Design', 'Storage Limitation'], 'gdpr_suggestions': ['Improve GDPR compliance for Cross-border Data Transfer', 'Improve GDPR compliance for Data Breach Notification'], 'dpdp_score': 87.5, 'dpdp_compliant_labels': ['Consent and Notice', 'Significant Data Fiduciary', 'Data Security Safeguards', 'Data Principal Rights', 'Data Processing Limitations', 'Data Protection Board', 'Data Localization'], 'dpdp_suggestions': ['Improve DPDP compliance for Grievance Redressal'], 'overall_compliance_score': 81.2}
+2025-04-26 12:47:25,425 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:47:25] "POST /analyze HTTP/1.1" 200 -
+2025-04-26 12:48:20,017 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 25.0, 'gdpr_compliant_labels': ['Consent Management', 'Data Subject Rights'], 'gdpr_suggestions': ['Improve GDPR compliance for Data Protection by Design', 'Improve GDPR compliance for Cross-border Data Transfer', 'Improve GDPR compliance for Purpose Limitation'], 'dpdp_score': 37.5, 'dpdp_compliant_labels': ['Significant Data Fiduciary', 'Consent and Notice', 'Data Principal Rights'], 'dpdp_suggestions': ['Improve DPDP compliance for Data Localization', 'Improve DPDP compliance for Data Processing Limitations', 'Improve DPDP compliance for Data Protection Board'], 'overall_compliance_score': 31.2}
+2025-04-26 12:48:20,026 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:48:20] "POST /analyze HTTP/1.1" 200 -
+2025-04-26 12:48:21,728 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 62.5, 'gdpr_compliant_labels': ['Data Subject Rights', 'Consent Management', 'Purpose Limitation', 'Data Protection by Design', 'Storage Limitation'], 'gdpr_suggestions': ['Improve GDPR compliance for Data Minimization', 'Improve GDPR compliance for Cross-border Data Transfer', 'Improve GDPR compliance for Data Breach Notification'], 'dpdp_score': 75.0, 'dpdp_compliant_labels': ['Significant Data Fiduciary', 'Data Principal Rights', 'Data Security Safeguards', 'Consent and Notice', 'Data Protection Board', 'Data Processing Limitations'], 'dpdp_suggestions': ['Improve DPDP compliance for Grievance Redressal', 'Improve DPDP compliance for Data Localization'], 'overall_compliance_score': 68.8}
+2025-04-26 12:48:21,734 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:48:21] "POST /analyze HTTP/1.1" 200 -
+2025-04-26 12:49:25,639 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 100.0, 'gdpr_compliant_labels': ['Data Minimization', 'Data Breach Notification', 'Purpose Limitation', 'Cross-border Data Transfer', 'Data Subject Rights', 'Data Protection by Design', 'Consent Management', 'Storage Limitation'], 'gdpr_suggestions': [], 'dpdp_score': 87.5, 'dpdp_compliant_labels': ['Data Principal Rights', 'Data Localization', 'Grievance Redressal', 'Significant Data Fiduciary', 'Data Security Safeguards', 'Consent and Notice', 'Data Processing Limitations'], 'dpdp_suggestions': ['Improve DPDP compliance for Data Protection Board'], 'overall_compliance_score': 93.8}
+2025-04-26 12:49:25,643 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:49:25] "POST /analyze HTTP/1.1" 200 -
+2025-04-26 12:52:16,172 - __main__ - DEBUG - Analysis complete: {'gdpr_score': 100.0, 'gdpr_compliant_labels': ['Purpose Limitation', 'Consent Management', 'Data Subject Rights', 'Storage Limitation', 'Data Minimization', 'Data Protection by Design', 'Cross-border Data Transfer', 'Data Breach Notification'], 'gdpr_suggestions': [], 'dpdp_score': 100.0, 'dpdp_compliant_labels': ['Consent and Notice', 'Data Principal Rights', 'Significant Data Fiduciary', 'Data Localization', 'Data Security Safeguards', 'Data Processing Limitations', 'Grievance Redressal', 'Data Protection Board'], 'dpdp_suggestions': [], 'overall_compliance_score': 100.0}
+2025-04-26 12:52:16,196 - werkzeug - INFO - 127.0.0.1 - - [26/Apr/2025 12:52:16] "POST /analyze HTTP/1.1" 200 -
